@@ -1,0 +1,6 @@
+Welcome to the php-duplicity wiki!
+
+Todo:
+* Support composer.
+* Support tar command
+* Support excluded subfolders.
