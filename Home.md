@@ -5,5 +5,5 @@ Todo:
 * Support tar command
 * Support excluded subfolders.
 * Support ftp and sftp destination.
-* Support new full backup.
+* Support new full backups.
 * Support deletion of old backups.
