@@ -7,3 +7,4 @@ Todo:
 * Support ftp and sftp destination.
 * Support new full backups.
 * Support deletion of old backups.
+* Create unit tests.
