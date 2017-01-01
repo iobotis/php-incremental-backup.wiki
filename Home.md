@@ -10,4 +10,5 @@ Todo:
 * Create unit tests.
 * Create a release.
 * Create exception.
-* Change name.
+* Change repo name.
+* Create a Factory.
