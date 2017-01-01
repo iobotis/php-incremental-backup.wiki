@@ -8,3 +8,6 @@ Todo:
 * Support new full backups.
 * Support deletion of old backups.
 * Create unit tests.
+* Create a release.
+* Create exception.
+* Change name.
