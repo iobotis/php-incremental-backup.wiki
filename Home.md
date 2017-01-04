@@ -11,6 +11,7 @@ Todo:
 * Create exception.
 * Change repo name.
 * Create a Factory.
+* Create method to set duplicity command.
 
 Done:
 * Support excluded subfolders.
