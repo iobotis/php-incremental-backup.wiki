@@ -13,6 +13,7 @@ Todo:
 * Create a Factory.
 * Create method to set duplicity command.
 * Return exit code and set output before.
+* Create execution class.
 
 Done:
 * Support excluded subfolders.
