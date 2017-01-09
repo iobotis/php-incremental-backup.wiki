@@ -12,7 +12,7 @@ Todo:
 * Create method to set duplicity command.
 * Return exit code and set output before.
 * Create execution class.
-* Make commands services(singleton objects).
+* Make commands services(singleton objects). Rename Command to Tool.
 
 Done:
 * Support excluded subfolders.
