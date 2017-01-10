@@ -11,6 +11,7 @@ Todo:
 * Create Binary container class(singleton object).
 * Get command function for incremental backup.
 * Get settings function.
+* Support Borg.
 
 Done:
 * Support excluded subfolders.
