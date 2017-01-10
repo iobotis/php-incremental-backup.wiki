@@ -9,6 +9,7 @@ Todo:
 * Create exception.
 * Make commands services(singleton objects)? Rename Command to Tool?
 * Create Binary container class(singleton object).
+* Get command function for incremental backup.
 
 Done:
 * Support excluded subfolders.
