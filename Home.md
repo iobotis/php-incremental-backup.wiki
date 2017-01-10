@@ -12,6 +12,7 @@ Todo:
 * Get command function for incremental backup.
 * Get settings function.
 * Support Borg.
+* Create client destination classes.
 
 Done:
 * Support excluded subfolders.
