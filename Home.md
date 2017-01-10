@@ -12,6 +12,7 @@ Todo:
 * Get settings function.
 * Support Borg.
 * Create client destination classes.
+* diff r option
 
 Done:
 * Support excluded subfolders.
