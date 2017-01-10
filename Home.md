@@ -13,6 +13,7 @@ Todo:
 * Return exit code and set output before.
 * Create execution class.
 * Make commands services(singleton objects). Rename Command to Tool.
+* Create Binary container class(singleton object).
 
 Done:
 * Support excluded subfolders.
