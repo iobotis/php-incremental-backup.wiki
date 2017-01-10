@@ -7,7 +7,7 @@ Todo:
 * Support deletion of old backups.
 * Create a release.
 * Create exception.
-* Make commands services(singleton objects). Rename Command to Tool.
+* Make commands services(singleton objects)? Rename Command to Tool?
 * Create Binary container class(singleton object).
 
 Done:
