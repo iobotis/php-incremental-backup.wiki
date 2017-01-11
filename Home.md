@@ -1,7 +1,6 @@
 
 
 Todo:
-* Support composer.
 * Support ftp and sftp destination.
 * Support new full backups.
 * Support deletion of old backups.
@@ -15,6 +14,7 @@ Todo:
 * diff r option
 
 Done:
+* Support composer.
 * Support excluded subfolders.
 * Create unit tests.
 * Support tar command
