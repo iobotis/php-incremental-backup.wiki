@@ -5,11 +5,9 @@ Todo:
 * Support new full backups.
 * Support deletion of old backups.
 * Create a release.
-* Make commands services(singleton objects)? Rename Command to Tool?
 * Create Binary container class(singleton object).
 * Get command function for incremental backup.
 * Get settings function.
-* Support Borg.
 * Create client destination classes.
 * diff r option
 
