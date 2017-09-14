@@ -10,6 +10,7 @@ Todo:
 * Get settings function.
 * Create client destination classes.
 * diff r option
+* create log service
 
 Done:
 * Support composer.
