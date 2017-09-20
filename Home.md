@@ -11,6 +11,7 @@ Todo:
 * Create client destination classes.
 * diff r option
 * create log service
+* create backup instance class.
 
 Done:
 * Support composer.
