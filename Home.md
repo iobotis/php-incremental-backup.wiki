@@ -1,24 +1,5 @@
+# Introduction
+This library is a wrapper to 3 tools that can be used to create incremental backups.
 
-
-Todo:
-* Support ftp and sftp destination.
-* Support new full backups.
-* Support deletion of old backups.
-* Create a release.
-* Create Binary container class(singleton object).
-* Get command function for incremental backup.
-* Get settings function.
-* Create client destination classes.
-* diff r option
-* create log service
-* create backup instance class.
-
-Done:
-* Support composer.
-* Support excluded subfolders.
-* Create unit tests.
-* Support tar command
-* Create execution class.
-* Create method to set duplicity command.
-* Create a Factory.
-* Create exceptions.
+# Website Backups
+We often need to backup our code for various projects, including joomla, wordpress and drupal cms. Frequently clients want to upload images, videos. documents or update their modules. For this, webmasters can give access to php scripts to "write" to the documents directory or even the code.
