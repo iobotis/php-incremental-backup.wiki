@@ -14,3 +14,9 @@ Accounts get hacked frequently, and malicious hackers can cause you to lose all 
 
 ## Server gets hacked
 It can happen that your server gets hacked. In that case, it would be great to have all your data backed up to another, eg through ftp connection. Although this could be tricky to accomplish.
+
+# Incremental Backup
+An incremental backup, as opposed to a full backup works as follows:
+ * At first, all data are backed up
+ * From that first time and then, each time the tool is run, the changes are backed up.
+This way, space is saved when you need regular backups of your code & data.
