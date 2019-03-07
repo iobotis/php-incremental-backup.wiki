@@ -1,10 +1,13 @@
 # Installation
 
 ## Though composer
-Since the package is not published at packalist.org, you have to add a repository setting in your composer or download:
+Since the package is  published at packalist.org, can be installed through composer:
 
+composer require iobotis/php-incremental-backup
 
 ## Download
+
+Download package and run composer install at the package root directory.
 
 # Set up options
 
